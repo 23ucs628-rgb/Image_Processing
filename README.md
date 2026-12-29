@@ -19,7 +19,6 @@ Loads an image in grayscale and applies:
 - Detects edges using the Canny operator
 - Applies Otsu's thresholding to the edge image
 
-> **Implementation note:** The original coursework function was named `adaptive_median_filter`, but it applies successive standard median-blur operations. This repository calls it `iterative_median_filter` to describe what the code actually does. It is not the adaptive median filtering algorithm.
 
 ## Technologies
 - Python
@@ -64,7 +63,6 @@ Place an image file in the `sample_images/` folder. For example:
 sample_images/input.jpg
 ```
 
-The sample image is not included in this repository; use an image you have permission to share.
 
 ## Run the scripts
 
@@ -96,6 +94,3 @@ digital-image-processing/
 ├── .gitignore
 └── README.md
 ```
-
-## Scope and limitations
-This is an academic implementation of classical image-processing operations. It does not implement a trained machine-learning or deep-learning model. The filtering sequence is iterative median filtering, not adaptive median filtering. Results depend on the selected input image and noise level.
